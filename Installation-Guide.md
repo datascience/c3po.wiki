@@ -5,7 +5,7 @@ This is an installation guide for c3po. It will help you setup and run the comma
 * Java 1.6
 * MongoDB 2.0.5 or higher
 * Some Application Server (Tomcat/Jetty/JBoss 7) (Tested with JBoss 7)
-* c3po command line app ()
+* c3po command line app 0.1.1 (https://github.com/downloads/peshkira/c3po/c3po-cmd-0.1.1.zip ~3MB)
 * c3po war ()
 * FITS 0.6 (optional)
 
@@ -29,7 +29,7 @@ in your home directory and replace the following properties. The thread count sp
 >db.name=c3po
 
 ### Command Line Application
-If you have downloaded the command line application, you can run it with
+If you have downloaded the command line application (https://github.com/peshkira/c3po/downloads), you can run it with
 java -jar c3po.jar or the script provided. When you run the app without any parameters an error will be thrown and the help will be printed out. In general there are a couple of modes for the command line.
 You can parse the FITS files from a directory of your choice (-g switch). You will also have to supply a collection name (-c switch), which will be an identifier of the data you just parsed. If your data is distributed into sub folders use the recursive option (-r switch).
 The command line app also has the ability to generate a profile and to export the data in a csv file, that can be analyzed with tools like Microsoft Excel or OpenOffice/LibreOffice.
