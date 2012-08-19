@@ -6,7 +6,7 @@ This is an installation guide for c3po. It will help you setup and run the comma
 * MongoDB 2.0.5 or higher
 * Some Application Server (Tomcat/Jetty/JBoss 7) (Tested with JBoss 7)
 * c3po command line app 0.1.1 (https://github.com/downloads/peshkira/c3po/c3po-cmd-0.1.1.zip ~3MB)
-* c3po war ()
+* c3po war (https://github.com/downloads/peshkira/c3po/c3po-webapp-0.1.0-CR.war ~31MB)
 * FITS 0.6 (optional)
 
 ## Setup
@@ -35,7 +35,7 @@ You can parse the FITS files from a directory of your choice (-g switch). You wi
 The command line app also has the ability to generate a profile and to export the data in a csv file, that can be analyzed with tools like Microsoft Excel or OpenOffice/LibreOffice.
 
 ### Web App
-In order to deploy the web app get the .war file and deploy it into a application server of your choice.
+In order to deploy the web app get the .war file (https://github.com/peshkira/c3po/downloads) and deploy it into a application server of your choice.
 The web app is created with PlayFramework version 2.0.1 and might not run in all containers.
 The generated war is created according to this guide: https://github.com/dlecan/play2-war-plugin/tree/release-0.7. If you follow the setup for the server of your choice, the application should be up and running. (Tested on JBoss 7.0.2)
 
