@@ -37,6 +37,6 @@ The command line app also has the ability to generate a profile and to export th
 ### Web App
 In order to deploy the web app get the .war file (https://github.com/peshkira/c3po/downloads) and deploy it into a application server of your choice.
 The web app is created with PlayFramework version 2.0.1 and might not run in all containers.
-The generated war is created according to this guide: https://github.com/dlecan/play2-war-plugin/tree/release-0.7. If you follow the setup for the server of your choice, the application should be up and running. (Tested on JBoss 7.0.2)
+The generated war is created according to [this](https://github.com/dlecan/play2-war-plugin/tree/release-0.5#how-to-deploy-in-my-favorite-application-server-) guide (Thanks to [dlecan](https://github.com/dlecan)). If you follow the setup for the server of your choice, the application should be up and running. (Tested on JBoss 7.0.2)
 
 If you have any questions, contact me!
