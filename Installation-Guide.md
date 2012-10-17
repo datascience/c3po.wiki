@@ -20,13 +20,13 @@ c3po relies on some simple configuration parameters, like the db name, db host, 
 Defaults are supplied within the jar. However, if you want to override them create a file called '.c3poconfig'
 in your home directory and replace the following properties. The thread count specifies how many threads will be used during the parsing of the fits files.
 
->c3po.thread.count = 8
 
->db.host=localhost
-
->db.port=27017
-
->db.name=c3po
+```
+c3po.thread.count = 8
+db.host=localhost
+db.port=27017
+db.name=c3po
+```
 
 ### Command Line Application
 If you have downloaded the command line application (https://github.com/peshkira/c3po/downloads), you can run it with
