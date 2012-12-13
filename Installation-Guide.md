@@ -3,7 +3,7 @@ This is an installation guide for c3po. It will help you setup and run the comma
 
 ## Requirements
 * Java 1.6
-* MongoDB 2.0.5 or higher
+* MongoDB 2.0.5 or higher (64 Bit)
 * Some Application Server (Tomcat/Jetty/JBoss 7) (Tested with JBoss 7 and Netty)
 * c3po command line app 0.2.0 (https://github.com/downloads/peshkira/c3po/c3po-cmd-0.2.0.jar ~3MB)
 * c3po war (https://github.com/downloads/peshkira/c3po/c3po-0.2.0.war ~56MB)
