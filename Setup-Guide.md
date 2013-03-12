@@ -76,9 +76,9 @@ Fire up a Browser and navigate to ```localhost:9000/c3po```. You should see the 
 
 This is tested under Linux and Unix, so Windows users might need to do something different. Please refer to the play guide or deploy in a servlet container.
 
-**JBoss**
+**JBoss/Tomcat**
 
-Normally the war should be deployable in any servlet container, however it is tested only in JBoss 7.0.2, 7.1.0 and 7.1.1. If you want to try another version or another server follow this guide, but you might need to do some things differently. For more information also check [this](https://github.com/dlecan/play2-war-plugin/) guide. (Thanks to [dlecan](https://github.com/dlecan))
+Normally the war should be deployable in any servlet container, however it is tested only in JBoss 7.0.2, 7.1.0 and 7.1.1 and Tomcat 7. If you want to try another version or another server follow this guide, but you might need to do some things differently. For more information also check [this](https://github.com/dlecan/play2-war-plugin/) guide. (Thanks to [dlecan](https://github.com/dlecan))
 
 If you choose JBoss, then you will have to navigate to ```cd ~/c3po/c3po-webapi``` and execute ```play package```. This will generate a .war in your target folder. Take the war and rename it to ROOT.war. (Read dlecans guide for more information, why this is necessary). 
 Depending on the version of JBoss you have chosen, you will also have to do some minor adjustments to the JBoss standalone.xml configuration file. Refer to dlecans guide for the actual steps (https://github.com/dlecan/play2-war-plugin/wiki/Deployment).
