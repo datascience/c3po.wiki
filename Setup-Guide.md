@@ -1,5 +1,5 @@
 # Setup Guide
-This is an installation guide for C3PO 0.2.0. It will help you setup and run the command line application as well as the web app in a server of your choice.
+This is an installation guide for C3PO 0.3.0. It will help you setup and run the command line application as well as the web app in a server of your choice. If you don't want to build the application yourself, please download the binaries [here](https://github.com/peshkira/c3po/wiki/Downloads).
 
 ## Requirements
 * Java 1.6
@@ -34,7 +34,7 @@ cd ~/c3po/
 mvn clean install -Dmaven.test.skip  # skip the tests and wait for maven to download the internet
 cd c3po-cmd                          # navigate to the cli project
 mvn assembly:assembly                # build the runnable jar
-cp target/c3po-cmd-0.2.0-jar-with-dependencies ~/Desktop/c3po-cmd-0.2.0.jar  #optionally copy the runnable jar to your desktop or another location
+cp target/c3po-cmd-0.3.0-jar-with-dependencies ~/Desktop/c3po-cmd-0.3.0.jar  #optionally copy the runnable jar to your desktop or another location
 ```
 
 **Run**
@@ -47,6 +47,7 @@ Provided, you have build the executable jar, just run this command ```java -jar 
 ```
 -c  # defines the name of the collection on which to operate (required)
 -g  # parse the FITS files from a directory
+-i  # defines the type of metadata. Currently we support 'FITS' (default) and 'TIKA'.
 -r  # traverses the supplied directory recursively (optional) (use in combination with -g)
 
 -p  # generates a xml profile of the specified collection
@@ -67,7 +68,7 @@ The Web App is developed with the [Play Framework](http://www.playframework.com)
 1. natively (with play)
 2. deploy a war in a servlet container
 
-Note that version 0.2.0 uses Play 2.0.4, so make sure you install the correct version.
+Note that version 0.3.0 uses Play 2.0.4, so make sure you install the correct version.
 
 **Native**
 
