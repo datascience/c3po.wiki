@@ -17,7 +17,7 @@ C3PO relies on some simple configuration parameters, like the db name, db host, 
 Defaults are supplied within the jar. However, if you want to override them create a file called ```.c3poconfig``` in your home directory and replace the properties you want. C3PO will use the defaults for all properties that you skip.
 
 ```
-c3po.thread.count = 8  # specifies how many threads will be used during parsing.
+c3po.thread.count=8  # specifies how many threads will be used during parsing.
 db.host=localhost      # the host where mongo is running
 db.port=27017          # the port where mongo is listening
 db.name=c3po           # the mongo db name
