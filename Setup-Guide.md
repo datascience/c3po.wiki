@@ -135,9 +135,9 @@ The Web App provides a UI for the data and allows you to filter the data, select
 **Build and Deploy**
 
 Note that version 0.4.0 uses Play 2.3, so make sure you install the correct version.
-If you want to run C3PO native in Netty (provided by the PlayFramework), then you have to install Play Framework on your system. Afterwards navigate to the webapi directory with cd ```~/c3po/c3po-webapi```. Execute the following command 
-```activator clean compile stage```.
+If you want to run C3PO native in Netty (provided by the PlayFramework), then you have to install Play Framework on your system. Afterwards navigate to the webapi directory with cd ```~/c3po/c3po-webapi```. Execute the command 
+```activator start``` will the run application immediately. Fire up a browser and navigate to localhost:9000/c3po. You should see the application running.
 
-This will generate everything you need. Just run the generated binary ```target/universal/stage/bin/c3po``` (for linux, unix) or ```target/universal/stage/bin/c3po.bat``` (for windows). This will run the app in production. Fire up a browser and navigate to localhost:9000/c3po. You should see the application running.
+Additionally, executing ```activator clean compile stage```will generate everything you need for the standalone version. Just run the generated binary ```target/universal/stage/bin/c3po``` (for linux, unix) or ```target/universal/stage/bin/c3po.bat``` (for windows). This will run the app in production. 
 
 If you have any questions, contact me!
