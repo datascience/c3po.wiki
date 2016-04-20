@@ -3,7 +3,8 @@ This is an installation guide for C3PO 0.4.0. It will help you setup and run the
 
 ## Requirements
 * Java 1.7,
-* MongoDB 3.2 or higher,
+* MongoDB 2.4 or higher,
+* Maven 3.0.5 (there are reported issues with newer versions of Maven!), 
 * Play Framework 2.3 or higher (if you want to run the web app),
 * FITS 0.6 or higher (optional)
 
