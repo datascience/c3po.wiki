@@ -12,7 +12,7 @@ This document describes C3PO architecture. The main logical blocks of the compon
 
 **Persistence layer** provides an interface to database systems. By default, C3PO works with [MongoDB](https://www.mongodb.com/), a scalable noSQL document store.
 
-* * Data analysis** contains algorithms to conduct research on data. There are classes to calculate statistics and distributions on properties of content.  Sampling allows calculation of representatives of the collection using different restraints, e.g. random, size-based and properties-based. The package also contains classes on **Conflict Resolution**, which is needed in situations when data quality of the collection is unsatisfactory. 
+**Data analysis** contains algorithms to conduct research on data. There are classes to calculate statistics and distributions on properties of content.  Sampling allows calculation of representatives of the collection using different restraints, e.g. random, size-based and properties-based. The package also contains classes on **Conflict Resolution**, which is needed in situations when data quality of the collection is unsatisfactory. 
 
 To access the Core, there are 2 modules. **Command-Line-Interface (CLI)** application is a text-based interface to populate C3PO and the database behind it with metadata from characterisation tools.
 **Web-application** provides a graphical user interface to interact with the stored data and do content profiling. 
