@@ -1,9 +1,9 @@
 # Setup Guide
-This is an installation guide for C3PO 0.4.0. It will help you setup and run the command line application as well as the web app in a server of your choice. 
+This is an installation guide for C3PO 0.5.0. It will help you setup and run the command line application as well as the web app in a server of your choice. 
 
 ## Requirements
-* Java 1.7,
-* MongoDB 2.4 or higher,
+* Java 1.8,
+* MongoDB 3.2 or higher,
 * Maven 3.0.5 (there are reported issues with newer versions of Maven!), 
 * Play Framework 2.3 or higher (if you want to run the web app),
 * FITS 0.6 or higher (optional)
@@ -122,22 +122,24 @@ c3po.rule.create_element_identifier=true         # a rule that creates element i
 c3po.adaptor.tika.version="unknown"              # the tika version (if tika files were processed)
 
 #DB default Properties
-db.host=localhost                                # the host where mongo is running
+db.host=127.0.0.1                                # the host where mongo is running
 db.port=27017                                    # the port where mongo is listening
 db.name=c3po                                     # the name of the db
 ```
 
 ###Web Application
 
-v0.4.0
+v0.5.0
 
 The Web App provides a UI for the data and allows you to filter the data, select some sample records, export data (xml profile and csv), but also to integrate with tools like PLATO and SCOUT.
 
 **Build and Deploy**
 
-Note that version 0.4.0 uses Play 2.3, so make sure you install the correct version.
+Note that version 0.5.0 uses Play 2.3, so make sure you install the correct version.
 If you want to run C3PO native in Netty (provided by the PlayFramework), then you have to install Play Framework on your system. Afterwards navigate to the webapi directory with cd ```~/c3po/c3po-webapi```. Execute the command 
 ```activator start``` will the run application immediately. Fire up a browser and navigate to localhost:9000/c3po. You should see the application running.
+
+To correctly visualize all distributions on the overview page, copy the config file ```c3po/c3po-core/src/main/resources/c3po.template_config``` to ```~/.c3po.template_config```.
 
 Additionally, executing ```activator clean compile stage```will generate everything you need for the standalone version. Just run the generated binary ```target/universal/stage/bin/c3po``` (for linux, unix) or ```target/universal/stage/bin/c3po.bat``` (for windows). This will run the app in production. 
 
