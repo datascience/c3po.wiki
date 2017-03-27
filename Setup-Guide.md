@@ -11,12 +11,21 @@ This is an installation guide for C3PO 0.5.0. It will help you setup and run the
 ## Setup
 Install Java, MongoDB (http://www.mongodb.org) and FITS(0.6) (http://projects.iq.harvard.edu/fits), if you haven't. Take a note of the port where the mongo daemon is running (27017 by default).
 Clone this repository to a location of your choice. (For this guide we assume ~/c3po)
+Run Maven:
+```
+cd ~/c3po
+mvn clean install
+cd ~/c3po/c3po-cmd
+mvn assembly:assembly
+```
+
+You can find the command line c3po in ~/c3po/c3po-cmd/target. 
 
 ### General
 
 The command line of c3po has several modes you can choose from. To use c3po use the following command:
 ```
-java -jar c3po-cmd.jar
+java -jar c3po-cmd-0.5.0-jar-with-dependencies.jar
 ```
 This will output an error message with the modes that you can use. Here are all the available modes and their options you can use. The ones with the '*' are obligatory.
 
