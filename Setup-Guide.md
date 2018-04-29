@@ -1,6 +1,8 @@
 # Setup Guide
 This is an installation guide for C3PO 0.6.0. It will help you setup and run the command line application as well as the web app in a server of your choice. 
 
+Now it is also possible to install C3PO using `docker`. The instructions are at the bottom of the page.
+
 ## Requirements
 * Java 1.8,
 * MongoDB 3.2 or higher,
@@ -145,5 +147,19 @@ To run web-api, execute command ```sbt "project c3po-webapi" run``` from ```~/c3
 Fire up a browser and navigate to localhost:9000/c3po. You should see the application running.
 
 Additionally, executing ```sbt clean compile assembly```will generate everything you need for the standalone version. Just run the generated binary ```~/c3po/c3po-webapi/target/scala-2.11/c3po-webapi-assembly-0.1-SNAPSHOT.jar``` . This will run the app in production. 
+
+
+###Docker
+
+Make sure docker v.17 (or higher) is installed. Instead of "/path/on/host" specify a location of folder with FITS files. Execute:
+
+`cd ~/c3po/
+docker build . -t c3pobundle
+docker run -i -t --network=host -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle`
+
+Once everything is installed, C3PO is available at localhost:9000/c3po
+
+
+
 
 If you have any questions, contact me!
