@@ -153,7 +153,8 @@ Additionally, executing ```sbt clean compile assembly```will generate everything
 
 Make sure docker v.17 (or higher) is installed. Instead of "/path/on/host" specify a location of folder with FITS files. Execute:
 
-```cd ~/c3po/
+```
+cd ~/c3po/
 docker build . -t c3pobundle
 docker run -i -t --network=host -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle
 ```
