@@ -1,11 +1,10 @@
 # Setup Guide
-This is an installation guide for C3PO 0.5.0. It will help you setup and run the command line application as well as the web app in a server of your choice. 
+This is an installation guide for C3PO 0.6.0. It will help you setup and run the command line application as well as the web app in a server of your choice. 
 
 ## Requirements
 * Java 1.8,
 * MongoDB 3.2 or higher,
-* Maven 3.0.5 (there are reported issues with newer versions of Maven!), 
-* Play Framework 2.3 or higher (if you want to run the web app),
+* sbt 1.0 or higher,
 * FITS 0.6 or higher (optional)
 
 ## Setup
@@ -14,18 +13,17 @@ Clone this repository to a location of your choice. (For this guide we assume ~/
 Run Maven:
 ```
 cd ~/c3po
-mvn clean install
-cd ~/c3po/c3po-cmd
-mvn assembly:assembly
+sbt clean compile assembly
+
 ```
 
-You can find the command line c3po in ~/c3po/c3po-cmd/target. 
+You can find the command line c3po in ~/c3po/c3po-cmd/target/scala-2.11. 
 
 ### General
 
 The command line of c3po has several modes you can choose from. To use c3po use the following command:
 ```
-java -jar c3po-cmd-0.5.0-jar-with-dependencies.jar
+java -jar c3po-cmd-assembly-0.1-SNAPSHOT.jar
 ```
 This will output an error message with the modes that you can use. Here are all the available modes and their options you can use. The ones with the '*' are obligatory.
 
@@ -138,18 +136,14 @@ db.name=c3po                                     # the name of the db
 
 ###Web Application
 
-v0.5.0
-
 The Web App provides a UI for the data and allows you to filter the data, select some sample records, export data (xml profile and csv), but also to integrate with tools like PLATO and SCOUT.
 
 **Build and Deploy**
 
-Note that version 0.5.0 uses Play 2.3, so make sure you install the correct version.
-If you want to run C3PO native in Netty (provided by the PlayFramework), then you have to install Play Framework on your system. Afterwards navigate to the webapi directory with cd ```~/c3po/c3po-webapi```. Execute the command 
-```activator start``` will the run application immediately. Fire up a browser and navigate to localhost:9000/c3po. You should see the application running.
+Note that version 0.6.0 uses Play 2.4, so make sure you install the correct version.
+To run web-api, execute command ```sbt "project c3po-webapi" run``` from ```~/c3po```.
+Fire up a browser and navigate to localhost:9000/c3po. You should see the application running.
 
-To correctly visualize all distributions on the overview page, copy the config file ```c3po/c3po-core/src/main/resources/c3po.template_config``` to ```~/.c3po.template_config```.
-
-Additionally, executing ```activator clean compile stage```will generate everything you need for the standalone version. Just run the generated binary ```target/universal/stage/bin/c3po``` (for linux, unix) or ```target/universal/stage/bin/c3po.bat``` (for windows). This will run the app in production. 
+Additionally, executing ```sbt clean compile assembly```will generate everything you need for the standalone version. Just run the generated binary ```~/c3po/c3po-webapi/target/scala-2.11/c3po-webapi-assembly-0.1-SNAPSHOT.jar``` . This will run the app in production. 
 
 If you have any questions, contact me!
