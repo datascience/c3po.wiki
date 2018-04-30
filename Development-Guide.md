@@ -21,5 +21,3 @@ In order to build the app use ```sbt clean compile assembly```. This will create
 
 To run/debug the web-app, just execute ```sbt "project c3po-webapi" run``` from the root folder. All changes you make to the webapi will be immediately visible upon refresh.
 
-## Tips
- - For the tests, mongo will need to run
