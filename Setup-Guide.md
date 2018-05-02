@@ -115,7 +115,7 @@ Usage: c3po remove [options]
        The name of the collection
 ```
 
-###Advanced
+### Advanced
 
 C3PO relies on some simple configuration parameters, like the db name, db host, db port, etc. Defaults are supplied within the jar, so you don't have to do anything. However, if you want to override them create a file called .c3poconfig in your home directory and replace the properties you want. C3PO will use the defaults for all properties that you skip. Here are the defaults.`
 ```
@@ -136,7 +136,7 @@ db.port=27017                                    # the port where mongo is liste
 db.name=c3po                                     # the name of the db
 ```
 
-###Web Application
+### Web Application
 
 The Web App provides a UI for the data and allows you to filter the data, select some sample records, export data (xml profile and csv), but also to integrate with tools like PLATO and SCOUT.
 
@@ -149,7 +149,7 @@ Fire up a browser and navigate to localhost:9000/c3po. You should see the applic
 Additionally, executing ```sbt clean compile assembly```will generate everything you need for the standalone version. Just run the generated binary ```~/c3po/c3po-webapi/target/scala-2.11/c3po-webapi-assembly-0.1-SNAPSHOT.jar``` . This will run the app in production. 
 
 
-###Docker
+### Docker
 
 Make sure docker v.17 (or higher) is installed. Instead of "/path/on/host" specify a location of folder with FITS files. Execute:
 
