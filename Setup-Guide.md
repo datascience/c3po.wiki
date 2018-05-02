@@ -159,7 +159,7 @@ docker build . -t c3pobundle
 docker run -i -t --network=host -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle
 ```
 
-Once everything is installed, C3PO is available at localhost:9000/c3po
+Once everything is installed, C3PO is available at http://localhost:9000/c3po.
 
 
 
