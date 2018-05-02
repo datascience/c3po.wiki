@@ -16,7 +16,6 @@ Run Maven:
 ```
 cd ~/c3po
 sbt clean compile assembly
-
 ```
 
 You can find the command line c3po in ~/c3po/c3po-cmd/target/scala-2.11. 
@@ -151,17 +150,16 @@ Additionally, executing ```sbt clean compile assembly```will generate everything
 
 ### Docker
 
-Make sure docker v.17 (or higher) is installed. Instead of "/path/on/host" specify a location of folder with FITS files. Execute:
-
+Docker allows users to start a local instance of C3PO without manual installation of sbt, java and MongoDB. Make sure docker v.17 (or higher) is installed. Specify a location of folder with FITS files instead of "/path/on/host" and execute:
 ```
 cd ~/c3po/
 docker build . -t c3pobundle
 docker run -i -t --network=host -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle
 ```
 
-Once everything is installed, C3PO is available at http://localhost:9000/c3po.
+Once the message `(Server started, use Ctrl+D to stop and go back to the console...)` gets printed, C3PO is available at http://localhost:9000/c3po.
 
 
 
 
-If you have any questions, contact me!
+If you have any additional questions, please contact me.
