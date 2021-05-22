@@ -150,11 +150,11 @@ Additionally, executing ```sbt clean compile assembly```will generate everything
 
 ### Docker
 
-Docker allows users to start a local instance of C3PO without manual installation of sbt, java and MongoDB. Make sure docker v.17 (or higher) is installed. Specify a location of folder with FITS files instead of "/path/on/host" and execute:
+Docker allows users to start a local instance of C3PO skipping manual installation of sbt, java, and MongoDB. Make sure docker v.17 (or higher) is installed. Specify a location of folder with FITS files instead of "/path/on/host" and execute:
 ```
 cd ~/c3po/
 docker build . -t c3pobundle
-docker run -i -t --network=host -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle
+docker run -it -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle
 ```
 
 Once the message `(Server started, use Ctrl+D to stop and go back to the console...)` gets printed, C3PO is available at http://localhost:9000/c3po.
@@ -162,4 +162,4 @@ Once the message `(Server started, use Ctrl+D to stop and go back to the console
 
 
 
-If you have any additional questions, please contact me.
+If you have any additional questions, please contact us.
