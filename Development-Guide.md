@@ -17,7 +17,22 @@ c3po
 |-- c3po-webapi
 ```
 
+## Build
+
 In order to build the app use ```sbt clean compile assembly```. This will create a jar with dependencies in the target folder.
 
-To run/debug the web-app, just execute ```sbt "project c3po-webapi" run``` from the root folder. All changes you make to the webapi will be immediately visible upon refresh.
+## Run
+
+To run the web-app, execute ```sbt "project c3po-webapi" run``` from the root folder. 
+
+## Debug
+
+To debug the app, execute ```sbt "project c3po-webapi" run``` with the following VM params:
+```
+-Xms512M -Xmx1024M -Xss1M -XX:+CMSClassUnloadingEnabled -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005
+```
+Intellij Idea is able to connect to the debug session automatically (no remote debugging needed).
+
+All changes you make to any component of C3PO are automatically compiled upon refresh.
+
 
