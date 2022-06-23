@@ -157,6 +157,14 @@ docker build . -t c3pobundle
 docker run -it -p 9000:9000 -v **/path/on/host**:/data/FITS c3pobundle
 ```
 
+Alternatively, we have prepared and pushed an image with the bundle to Docker hub. You can use the image directly like:
+
+```
+docker run -it -p **port**:9000 -v **/path/on/host**:/data/FITS artourkin/c3po:latest
+```
+
+
+
 Once the message `(Server started, use Ctrl+D to stop and go back to the console...)` gets printed, C3PO is available at http://localhost:9000/c3po.
 
 
